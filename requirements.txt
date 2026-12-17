@@ -1,0 +1,13 @@
+# Core UI + HTTP
+PyQt5>=5.15
+requests>=2.31
+pyyaml>=6.0
+
+# PDF extraction
+PyMuPDF>=1.23
+
+# Browser automation (workflow system + Textile Exchange scraper)
+playwright>=1.40
+
+# OEKO-TEX PFX cert auth (non-Windows only)
+# requests-pkcs12>=1.0

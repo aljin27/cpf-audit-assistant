@@ -1,0 +1,21 @@
+# CPF Audit Assistant — runtime configuration template
+# Copy to config.yaml and fill in your values.
+# config.yaml is gitignored — never commit it.
+
+nova_api:
+  url:   "https://your-ai-api.example.com/v1/chat/completions"
+  model: "your-model-name"
+  key:   ""   # enter in GUI Settings dialog — not stored here
+
+oekotex_api:
+  base_url:                "https://ot-connector.oeko-tex.com"
+  username:                "your-username"
+  password:                "your-password"
+  # Windows: auto-discovers cert from Windows store (issuer: OEKO-TEX Connector CA)
+  windows_cert_thumbprint: "auto"
+  # Linux/macOS: use PEM files instead
+  # client_cert_pem: "/path/to/client.pem"
+  # client_key_pem:  "/path/to/client.key"
+
+workflow_app:
+  task_url: "https://your-workflow-app.example.com/task#"
